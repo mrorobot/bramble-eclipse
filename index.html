@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#090918" />
+    <title>Bramble • The Seven Stages of Life — Eclipse</title>
+    <link rel="stylesheet" href="src/style.css" />
+  </head>
+  <body>
+    <main id="stage">
+      <canvas
+        width="1728"
+        height="972"
+        aria-label="Bramble, stage one. Move with A and D, jump with Space, interact with E. Pause for controls."
+      ></canvas>
+      <button id="pause" aria-label="Pause game">
+        <svg viewBox="0 0 32 32"><path d="M11 8v16M21 8v16" /></svg>
+      </button>
+      <nav id="pad" aria-label="Touch controls">
+        <button data-act="left" aria-label="Left">
+          <svg viewBox="0 0 40 40"><path d="M24 10L14 20l10 10" /></svg>
+        </button>
+        <button data-act="right" aria-label="Right">
+          <svg viewBox="0 0 40 40"><path d="M16 10l10 10-10 10" /></svg>
+        </button>
+        <button data-act="up" aria-label="Climb up or aim high">↑</button>
+        <button data-act="down" aria-label="Climb down or place">↓</button>
+        <button data-act="jump" aria-label="Jump">
+          <svg viewBox="0 0 40 40"><path d="M10 22l10-11 10 11M20 12v19" /></svg>
+        </button>
+        <button data-act="bomb" aria-label="Bomb">
+          <svg viewBox="0 0 40 40">
+            <circle cx="18" cy="24" r="10" />
+            <path d="M18 14l3-6 7 2 3-5" />
+          </svg>
+        </button>
+        <button data-act="fire" aria-label="Fire">
+          <svg viewBox="0 0 40 40"><path d="M15 30V13L20 6l5 7v17ZM14 34h12M15 18h10" /></svg>
+        </button>
+        <button data-act="use" aria-label="Interact" hidden>Use</button>
+      </nav>
+      <section id="overlay" hidden></section>
+    </main>
+    <div id="rotate">Turn your device sideways to play Eclipse.</div>
+    <script src="src/world.js"></script>
+    <script src="src/rooms.js"></script>
+    <script src="src/devices.js"></script>
+    <script src="src/actors.js"></script>
+    <script src="src/landscape.js"></script>
+    <script src="src/sprites.js"></script>
+    <script src="src/view.js"></script>
+    <script src="src/clockwork.js"></script>
+    <script src="src/exam.js"></script>
+    <script src="src/hero.js"></script>
+    <script src="src/gallery.js"></script>
+    <script src="src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,9 @@
+node_modules/
+Eclipse.html
+Library.html
+dist/
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*
