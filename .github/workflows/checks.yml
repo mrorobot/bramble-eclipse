@@ -1,0 +1,24 @@
+name: Eclipse checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Run both routes and system checks
+        run: node tests/check.cjs
+      - name: Build offline games
+        run: |
+          node bundle.cjs Eclipse.html
+          node bundle.cjs Library.html library
